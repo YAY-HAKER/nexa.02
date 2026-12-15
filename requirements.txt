@@ -1,0 +1,4 @@
+requests>=2.31
+python-dotenv>=1.0
+pytrends>=4.9.2
+pandas>=2.0
